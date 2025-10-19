@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Profile Card</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- Profile Card -->
+    <article class="profile-card" data-testid="test-profile-card">
+      <!-- Avatar -->
+      <figure class="avatar-container">
+        <img
+          src="https://i.pravatar.cc/150?img=3"
+          alt="User avatar"
+          data-testid="test-user-avatar"
+        />
+      </figure>
+
+      <!-- Content -->
+      <div class="profile-content">
+        <header>
+          <h2 data-testid="test-user-name">Edeghoghon Obozokhae</h2>
+        </header>
+
+        <p data-testid="test-user-bio">
+          A frontend developer passionate about creating clean, accessible, and
+          user-friendly web experiences. I love combining logic and design to
+          make digital products delightful.
+        </p>
+
+        <!-- Time -->
+        <p class="time">
+          Current time (ms):
+          <span data-testid="test-user-time" id="currentTime"></span>
+        </p>
+
+        <!-- Social Links -->
+        <nav aria-label="Social Links" data-testid="test-user-social-links">
+          <ul>
+            <li>
+              <a
+                href="https://twitter.com"
+                target="_blank"
+                rel="noopener noreferrer"
+                data-testid="test-user-social-twitter"
+                >Twitter</a
+              >
+            </li>
+            <li>
+              <a
+                href="https://github.com"
+                target="_blank"
+                rel="noopener noreferrer"
+                data-testid="test-user-social-github"
+                >GitHub</a
+              >
+            </li>
+            <li>
+              <a
+                href="https://linkedin.com"
+                target="_blank"
+                rel="noopener noreferrer"
+                data-testid="test-user-social-linkedin"
+                >LinkedIn</a
+              >
+            </li>
+          </ul>
+        </nav>
+
+        <!-- Hobbies -->
+        <section class="hobbies" data-testid="test-user-hobbies">
+          <h3>Hobbies</h3>
+          <ul>
+            <li>Video editing</li>
+            <li>Reading fiction</li>
+            <li>Learning design</li>
+          </ul>
+        </section>
+
+        <!-- Dislikes -->
+        <section class="dislikes" data-testid="test-user-dislikes">
+          <h3>Dislikes</h3>
+          <ul>
+            <li>Procrastination</li>
+            <li>Cluttered code</li>
+            <li>Dishonesty</li>
+          </ul>
+        </section>
+      </div>
+    </article>
+
+    <script src="app.js"></script>
+  </body>
+</html>
